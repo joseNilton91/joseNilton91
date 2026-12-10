@@ -37,7 +37,7 @@ formacion:
   actual: "Ingeniería en Ciencia de Datos — 6º semestre"
   tecnologo_1: "Diseño y Programación de Soluciones SaaS"
   tecnologo_2: "Análisis y Desarrollo de Sistemas de Información"
-disponibilidad: "Abierto a prácticas profesionales y empleo"
+disponibilidad: "Empleo"
 ```
 
 - 🔭 Enfocado en el desarrollo de **APIs y servicios backend** con **Java** y **Spring Boot**.
